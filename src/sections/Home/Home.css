@@ -20,7 +20,10 @@
   min-height: 100vh;
   min-height: 100svh;
   box-sizing: border-box;
-  padding-block: clamp(3rem, 7vw, 7rem);
+  padding-block-start: calc(
+    var(--site-header-height, 79px) + clamp(2.5rem, 6vw, 5rem)
+  );
+  padding-block-end: clamp(3rem, 7vw, 7rem);
   background:
     radial-gradient(ellipse at 86% 20%, #ffe5d1, transparent 38%),
     linear-gradient(125deg, #eceefd, #fff 78%);
@@ -52,7 +55,7 @@
   height: 3px;
   border-radius: 999px;
   background: var(--ia-orange);
-  content: '';
+  content: "";
 }
 
 .ia-home h1 {
@@ -127,7 +130,7 @@
   inset: 0.875rem -0.75rem -0.75rem 0.875rem;
   border-radius: 1.5rem;
   background: #ffd7b8;
-  content: '';
+  content: "";
 }
 
 .ia-home__frame {
@@ -224,7 +227,9 @@
   }
 
   .ia-home__button {
-    transition: background-color 180ms ease, transform 180ms ease;
+    transition:
+      background-color 180ms ease,
+      transform 180ms ease;
   }
 }
 
